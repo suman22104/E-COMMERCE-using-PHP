@@ -1,0 +1,6 @@
+{
+  "name": "Kora — Trust-First AI Commerce",
+  "description": "An AI-guided, trust-first e-commerce platform with conversational concierge curation, Review Truth Scores, Price Intelligence, Smart Size & Fit prediction, Human Comparison, Bundle Builder, and Collaborative Shared Carts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
